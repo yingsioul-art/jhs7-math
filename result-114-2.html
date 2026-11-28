@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>114 學年第二次段考 · 我的答題檢查 · 七上數學</title>
+<style>
+:root{--paper:#f7f8f5;--ink:#20261f;--ink2:#525c50;--line:#d8ded4;--accent:#15803d;
+ --ok:#1f7a4d;--okbg:#e8f4ec;--no:#b3402f;--nobg:#fbecea;--warm:#b5762a;--warmbg:#fbf3e6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font:16px/1.85 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:26px 20px 90px}
+a{color:var(--accent)}
+a.back{display:inline-block;color:var(--ink2);text-decoration:none;font-size:14px}
+header{text-align:center;padding:12px 0 4px}
+.kick{font-size:12px;letter-spacing:.18em;color:var(--accent);font-weight:700}
+h1{font-size:25px;margin:.25em 0 .3em;line-height:1.5}
+h2{font-size:20px;margin:40px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+.sub{color:var(--ink2);font-size:14.5px}
+.score{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:20px 0 6px}
+.score div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 18px;text-align:center;min-width:120px}
+.score b{display:block;font-size:26px;font-variant-numeric:tabular-nums}
+.score .o b{color:var(--ok)} .score .x b{color:var(--no)} .score .e b{color:var(--warm)}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:middle}
+th{background:#eef1ea;font-size:13.5px;color:var(--ink2)}
+tr.o td:first-child{border-left:5px solid var(--ok)}
+tr.x td:first-child{border-left:5px solid var(--no)}
+tr.e td:first-child{border-left:5px solid var(--warm)}
+tr.q td:first-child{border-left:5px solid #9aa39a}
+.tag{display:inline-block;font-size:12.5px;border-radius:99px;padding:1px 9px;font-weight:700;white-space:nowrap}
+.tag.o{background:var(--okbg);color:var(--ok)} .tag.x{background:var(--nobg);color:var(--no)}
+.tag.e{background:var(--warmbg);color:var(--warm)} .tag.q{background:#eceeea;color:#5b635a}
+.know{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){.know{grid-template-columns:1fr}}
+.know>div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.know h3{margin:0 0 6px;font-size:16px}
+.know ul{margin:0;padding-left:1.2em}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:18px 0}
+.card.x{border-left:6px solid var(--no)} .card.e{border-left:6px solid var(--warm)} .card.q{border-left:6px solid #9aa39a}
+.card h3{margin:0 0 8px;font-size:17px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.card img{max-width:100%;border:1px solid var(--line);border-radius:8px;background:#fff;margin:4px 0 8px}
+.ans{display:flex;gap:10px;flex-wrap:wrap;margin:4px 0 10px;font-size:15px}
+.ans span{border-radius:8px;padding:3px 12px}
+.ans .me{background:var(--nobg)} .ans .me.blank{background:var(--warmbg)} .ans .right{background:var(--okbg)}
+.why{background:#fafbf8;border:1px dashed var(--line);border-radius:10px;padding:10px 14px}
+.why b.k{color:var(--accent)}
+.step{margin:2px 0}
+.trap{background:var(--nobg);border-radius:8px;padding:6px 12px;margin-top:8px;font-size:15px}
+.tip{background:var(--okbg);border-radius:8px;padding:6px 12px;margin-top:8px;font-size:15px}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.15;margin:0 2px;font-size:.92em}
+.fr>span:first-child{border-bottom:1.5px solid currentColor;padding:0 3px}
+details{margin-top:6px}
+summary{cursor:pointer;color:var(--ink2);font-size:14px}
+.go{display:inline-block;margin-top:8px;font-size:14px;text-decoration:none;border:1px solid var(--accent);border-radius:99px;padding:2px 12px}
+.go:hover{background:var(--accent);color:#fff}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="index.html">← 回七上數學自學站首頁</a>
+<header>
+ <div class="kick">我的答題檢查</div>
+ <h1>114 學年 七上數學 第二次段考</h1>
+ <div class="sub">範圍：第 2 章（2-1 因數與倍數、2-2 最大公因數與最小公倍數、2-3 分數的運算）<br>
+ 這份考卷學校沒有給解答，正確答案是 AI 自己解出來的，有疑問請問老師。</div>
+</header>
+
+<div class="score">
+ <div class="o"><b>14</b>答對</div>
+ <div class="x"><b>4</b>答錯</div>
+ <div class="e"><b>6</b>空白</div>
+ <div><b style="color:#5b635a">1</b>題目有問題</div>
+</div>
+<p class="sub" style="text-align:center">全卷 25 格。第一大題第 6 題題目數字本身有矛盾，不算你錯。</p>
+
+<h2>一、哪裡會、哪裡還不會</h2>
+<div class="know">
+ <div>
+  <h3 style="color:var(--ok)">✅ 已經會了</h3>
+  <ul>
+   <li>帶分數的倒數（一-1）、分數加減（一-4）</li>
+   <li>標準分解式（一-3）、用因數個數找數（一-2）</li>
+   <li>因數的判斷（二-2）、分配律能不能拆（二-3）</li>
+   <li>質數、合數、互質的觀念判斷（二-4）</li>
+   <li>互質的意思（三-1）、11 的倍數判別（三-2）</li>
+   <li>最小公倍數的應用（三-4）、最大公因數求正方形（三-5）</li>
+   <li>擴分（三-9）、互質＋範圍（三-10）、應用題比價錢（三-13）</li>
+  </ul>
+ </div>
+ <div>
+  <h3 style="color:var(--no)">❗ 還不會／要加強</h3>
+  <ul>
+   <li><b>最小公倍數取次方</b>：一-5、三-6 都算太大（多乘了）</li>
+   <li><b>分數除法</b>：除以負分數要「乘倒數」（三-7）</li>
+   <li><b>帶分數相減</b>：22<span class="fr"><span>3</span><span>4</span></span>−25<span class="fr"><span>3</span><span>4</span></span>（三-8）</li>
+   <li><b>寫成乘法的數是不是質數</b>：1×59、11×13（二-1、二-5 空白）</li>
+   <li><b>兩步驟的綜合題</b>：倍數判別＋標準分解（三-3）、恰有 3 個因數（三-12）、數字卡（三-11）、最簡分數＋最小公倍數（三-14）</li>
+  </ul>
+ </div>
+</div>
+
+<h2>二、逐題對答案</h2>
+<table>
+<tr><th>題號</th><th>你寫的</th><th>正確答案</th><th>結果</th></tr>
+<tr class="o"><td>一-1</td><td>−<span class="fr"><span>5</span><span>12</span></span></td><td>−<span class="fr"><span>5</span><span>12</span></span></td><td><span class="tag o">對</span></td></tr>
+<tr class="o"><td>一-2</td><td>28</td><td>28</td><td><span class="tag o">對</span></td></tr>
+<tr class="o"><td>一-3</td><td>2<sup>2</sup>×3<sup>3</sup>×17</td><td>2<sup>2</sup>×3<sup>3</sup>×17</td><td><span class="tag o">對</span></td></tr>
+<tr class="o"><td>一-4</td><td>−<span class="fr"><span>13</span><span>6</span></span></td><td>−<span class="fr"><span>13</span><span>6</span></span></td><td><span class="tag o">對</span></td></tr>
+<tr class="x"><td>一-5</td><td>576</td><td>96</td><td><span class="tag x">錯</span></td></tr>
+<tr class="q"><td>一-6</td><td>（空白）</td><td>14（題目有問題）</td><td><span class="tag q">不計</span></td></tr>
+<tr class="e"><td>二-1</td><td>（空白）</td><td>C</td><td><span class="tag e">空白</span></td></tr>
+<tr class="o"><td>二-2</td><td>B</td><td>B</td><td><span class="tag o">對</span></td></tr>
+<tr class="o"><td>二-3</td><td>A</td><td>A</td><td><span class="tag o">對</span></td></tr>
+<tr class="o"><td>二-4</td><td>B</td><td>B</td><td><span class="tag o">對</span></td></tr>
+<tr class="e"><td>二-5</td><td>（空白）</td><td>D</td><td><span class="tag e">空白</span></td></tr>
+<tr class="o"><td>三-1</td><td>4、13、17</td><td>4、13、17</td><td><span class="tag o">對</span></td></tr>
+<tr class="o"><td>三-2</td><td>7</td><td>7</td><td><span class="tag o">對</span></td></tr>
+<tr class="e"><td>三-3</td><td>（空白）</td><td>4321</td><td><span class="tag e">空白</span></td></tr>
+<tr class="o"><td>三-4</td><td>10080</td><td>10080</td><td><span class="tag o">對</span></td></tr>
+<tr class="o"><td>三-5</td><td>576</td><td>576</td><td><span class="tag o">對</span></td></tr>
+<tr class="x"><td>三-6</td><td>252</td><td>84</td><td><span class="tag x">錯</span></td></tr>
+<tr class="x"><td>三-7</td><td>−<span class="fr"><span>77</span><span>180</span></span></td><td>−<span class="fr"><span>19</span><span>60</span></span></td><td><span class="tag x">錯</span></td></tr>
+<tr class="x"><td>三-8</td><td>−<span class="fr"><span>35</span><span>4</span></span></td><td>−7</td><td><span class="tag x">錯</span></td></tr>
+<tr class="o"><td>三-9</td><td>14</td><td>14</td><td><span class="tag o">對</span></td></tr>
+<tr class="o"><td>三-10</td><td>5</td><td>5</td><td><span class="tag o">對</span></td></tr>
+<tr class="e"><td>三-11</td><td>（空白）</td><td>6180</td><td><span class="tag e">空白</span></td></tr>
+<tr class="e"><td>三-12</td><td>（空白）</td><td>124</td><td><span class="tag e">空白</span></td></tr>
+<tr class="o"><td>三-13</td><td>紅茶</td><td>紅茶</td><td><span class="tag o">對</span></td></tr>
+<tr class="e"><td>三-14</td><td>（空白）</td><td>乙＞甲＞丙</td><td><span class="tag e">空白</span></td></tr>
+</table>
+
+<h2>三、不會的題目：詳細解析</h2>
+<p class="sub">建議：先遮住解析自己再算一次，算不出來再一步一步往下看。</p>
+
+<!-- 一-5 -->
+<div class="card x">
+ <h3>第一大題 第 5 題 <span class="tag x">錯</span> <span class="tag q">2-2 最小公倍數</span></h3>
+ <img src="exam/q/g7-114-2_s1q5.png" alt="一-5 題目">
+ <div class="ans"><span class="me">你寫：576</span><span class="right">正確：96</span></div>
+ <div class="why">
+  <div class="step"><b class="k">觀念</b>：最小公倍數＝每一種質因數都要有，而且取「<b>最高</b>次方」，不是全部乘起來。</div>
+  <div class="step">① 先做標準分解：24＝2<sup>3</sup>×3、32＝2<sup>5</sup>、48＝2<sup>4</sup>×3</div>
+  <div class="step">② 質因數 2：次方有 3、5、4 → 取最高的 2<sup>5</sup></div>
+  <div class="step">③ 質因數 3：次方有 1、0、1 → 取 3<sup>1</sup></div>
+  <div class="step">④ [24, 32, 48]＝2<sup>5</sup>×3＝32×3＝<b>96</b></div>
+  <div class="trap">⚠️ 576 剛好是第三大題第 5 題的答案，可能是寫錯格。如果是自己算的，576＝2<sup>6</sup>×3<sup>2</sup>，2 和 3 的次方都比最高次方還多，代表把次方「加起來」了。</div>
+  <div class="tip">✔ 檢查法：96÷24＝4、96÷32＝3、96÷48＝2，三個都整除，而且找不到更小的。</div>
+ </div>
+ <a class="go" href="ex-2-2.html">去練 2-2 段考題 →</a>
+</div>
+
+<!-- 一-6 -->
+<div class="card q">
+ <h3>第一大題 第 6 題 <span class="tag q">題目有問題，不算錯</span></h3>
+ <img src="exam/q/g7-114-2_s1q6.png" alt="一-6 題目">
+ <div class="why">
+  <div class="step"><b class="k">公式</b>：兩數乘積＝最大公因數×最小公倍數，所以最大公因數＝252÷18＝14。</div>
+  <div class="step">但是最大公因數一定是最小公倍數的因數，14 不能整除 18，<b>這樣的 a、b 根本不存在</b>。空白是合理的，考試時照公式寫 14 就好，可以問老師這題怎麼給分。</div>
+ </div>
+</div>
+
+<!-- 二-1 -->
+<div class="card e">
+ <h3>第二大題 第 1 題 <span class="tag e">空白</span> <span class="tag q">2-1 質數</span></h3>
+ <img src="exam/q/g7-114-2_s2q1.png" alt="二-1 題目">
+ <div class="ans"><span class="me blank">你寫：空白</span><span class="right">正確：(C) 83</span></div>
+ <div class="why">
+  <div class="step"><b class="k">把題目翻譯成數學</b>：n 個小正方形排成長方形，長×寬＝n。「只能拼出一種」＝n 只能拆成 1×n＝<b>n 是質數</b>。</div>
+  <div class="step">① 81＝9×9（也可以 3×27）→ 不只一種</div>
+  <div class="step">② 87：8＋7＝15 是 3 的倍數 → 87＝3×29 → 不只一種</div>
+  <div class="step">③ 91＝7×13 → 不只一種（91 最常被誤認成質數！）</div>
+  <div class="step">④ 83：用 2、3、5、7 試除都除不盡（9×9＝81＜83，試到 7 就夠）→ 質數 → 只能 1×83</div>
+  <div class="tip">✔ 記住：看到「只能排一種長方形」「只能分成一種」→ 想到質數。</div>
+ </div>
+ <a class="go" href="factor.html">去練 2-1 因數與倍數 →</a>
+</div>
+
+<!-- 二-5 -->
+<div class="card e">
+ <h3>第二大題 第 5 題 <span class="tag e">空白</span> <span class="tag q">2-1 合數</span></h3>
+ <img src="exam/q/g7-114-2_s2q5.png" alt="二-5 題目">
+ <div class="ans"><span class="me blank">你寫：空白</span><span class="right">正確：(D) 11×13</span></div>
+ <div class="why">
+  <div class="step"><b class="k">觀念</b>：合數＝除了 1 和自己，<b>還有別的因數</b>。</div>
+  <div class="step">① 2、53 都是質數</div>
+  <div class="step">② 1×59＝59，乘 1 等於沒變，59 是質數 → 不是合數</div>
+  <div class="step">③ 11×13＝143，它有因數 11 和 13（不是 1 也不是自己）→ <b>合數</b></div>
+  <div class="trap">⚠️ 陷阱：題目故意寫成乘法。看到「兩個都大於 1 的數相乘」→ 一定是合數；有一個是 1 → 要看另一個數。</div>
+ </div>
+ <a class="go" href="factor.html">去練 2-1 因數與倍數 →</a>
+</div>
+
+<!-- 三-3 -->
+<div class="card e">
+ <h3>第三大題 第 3 題 <span class="tag e">空白</span> <span class="tag q">2-1 11 的倍數＋標準分解式</span></h3>
+ <img src="exam/q/g7-114-2_s3q3.png" alt="三-3 題目">
+ <div class="ans"><span class="me blank">你寫：空白</span><span class="right">正確：4321</span></div>
+ <div class="why">
+  <div class="step"><b class="k">突破口</b>：標準分解式裡有 ×11 → 554a 是 <b>11 的倍數</b>。你第 2 題 11 的倍數已經會了，這題只是多一步。</div>
+  <div class="step">① 11 的倍數判別：從個位往左，奇數位和 − 偶數位和要是 11 的倍數（包含 0）</div>
+  <div class="step">　奇數位（個位、百位）：a＋5；偶數位（十位、千位）：4＋5＝9</div>
+  <div class="step">　(a＋5)−9＝a−4 要是 0 → <b>a＝4</b>，這個數是 5544</div>
+  <div class="step">② 把 5544 做標準分解（短除法）：</div>
+  <div class="step">　5544÷2＝2772、÷2＝1386、÷2＝693（2 用了 3 次）</div>
+  <div class="step">　693÷3＝231、÷3＝77（3 用了 2 次）</div>
+  <div class="step">　77＝7×11</div>
+  <div class="step">　5544＝2<sup>3</sup>×3<sup>2</sup>×7<sup>1</sup>×11 → b＝3、c＝2、d＝1</div>
+  <div class="step">③ 密碼 abcd＝<b>4321</b></div>
+  <div class="tip">✔ 別忘了 7 只出現 1 次，d＝1（不是 0）。</div>
+ </div>
+</div>
+
+<!-- 三-6 -->
+<div class="card x">
+ <h3>第三大題 第 6 題 <span class="tag x">錯</span> <span class="tag q">2-2 最小公倍數應用</span></h3>
+ <img src="exam/q/g7-114-2_s3q6.png" alt="三-6 題目">
+ <div class="ans"><span class="me">你寫：252</span><span class="right">正確：84</span></div>
+ <div class="why">
+  <div class="step"><b class="k">翻譯</b>：甲每 21 分鐘回到 A、乙每 28 分鐘回到 A、丙每 6 分鐘回到 A（來回一趟剛好回 A）。三車同時在 A＝21、28、6 的公倍數，「最快」＝<b>最小公倍數</b>。你判斷要用最小公倍數是對的！</div>
+  <div class="step">① 21＝3×7、28＝2<sup>2</sup>×7、6＝2×3</div>
+  <div class="step">② 每個質因數取最高次方：2<sup>2</sup>、3<sup>1</sup>、7<sup>1</sup></div>
+  <div class="step">③ [21, 28, 6]＝4×3×7＝<b>84</b></div>
+  <div class="trap">⚠️ 252＝2<sup>2</sup>×3<sup>2</sup>×7，3 多乘了一次：21 和 6 都有一個 3，但它們是<b>同一個 3</b>，最小公倍數只取一次（最高次方是 1）。和第一大題第 5 題是同一種錯。</div>
+  <div class="tip">✔ 檢查法：84÷21＝4、84÷28＝3、84÷6＝14，都整除。算出來的數除以 3 還能整除每個數嗎？84÷3＝28，28 不是 21 的倍數 → 84 已經最小。</div>
+ </div>
+ <a class="go" href="gcdlcm.html">去練最大公因數與最小公倍數 →</a>
+</div>
+
+<!-- 三-7 -->
+<div class="card x">
+ <h3>第三大題 第 7 題 <span class="tag x">錯</span> <span class="tag q">2-3 分數四則運算</span></h3>
+ <img src="exam/q/g7-114-2_s3q7.png" alt="三-7 題目">
+ <div class="ans"><span class="me">你寫：−<span class="fr"><span>77</span><span>180</span></span></span><span class="right">正確：−<span class="fr"><span>19</span><span>60</span></span></span></div>
+ <div class="why">
+  <div class="step"><b class="k">順序</b>：先乘除、後加減。這題有兩塊，分開算再相加。</div>
+  <div class="step">① 第一塊：(−<span class="fr"><span>1</span><span>4</span></span>)×<span class="fr"><span>3</span><span>5</span></span>＝−<span class="fr"><span>3</span><span>20</span></span></div>
+  <div class="step">② 第二塊：<span class="fr"><span>3</span><span>8</span></span>÷(−<span class="fr"><span>9</span><span>4</span></span>)＝<span class="fr"><span>3</span><span>8</span></span>×(−<span class="fr"><span>4</span><span>9</span></span>)　← 除法變乘法，後面<b>倒過來</b></div>
+  <div class="step">　約分：3 和 9 約成 1 和 3；4 和 8 約成 1 和 2 → −<span class="fr"><span>1</span><span>6</span></span></div>
+  <div class="step">③ 相加：−<span class="fr"><span>3</span><span>20</span></span>＋(−<span class="fr"><span>1</span><span>6</span></span>)，通分成 60：−<span class="fr"><span>9</span><span>60</span></span>−<span class="fr"><span>10</span><span>60</span></span>＝<b>−<span class="fr"><span>19</span><span>60</span></span></b></div>
+  <div class="trap">⚠️ 你的 −<span class="fr"><span>77</span><span>180</span></span>＝−<span class="fr"><span>27</span><span>180</span></span>−<span class="fr"><span>50</span><span>180</span></span>，第一塊 −<span class="fr"><span>3</span><span>20</span></span>（＝−<span class="fr"><span>27</span><span>180</span></span>）是對的，問題出在<b>第二塊</b>算成了 −<span class="fr"><span>5</span><span>18</span></span>。除以分數一定要先寫出「×倒數」那一行，再約分。</div>
+  <div class="tip">✔ 通分時找分母的最小公倍數：[20, 6]＝60，不必用 180，數字小比較不會算錯。</div>
+ </div>
+ <a class="go" href="fraction.html">去練分數的運算 →</a>
+</div>
+
+<!-- 三-8 -->
+<div class="card x">
+ <h3>第三大題 第 8 題 <span class="tag x">錯</span> <span class="tag q">2-3 分配律＋帶分數</span></h3>
+ <img src="exam/q/g7-114-2_s3q8.png" alt="三-8 題目">
+ <div class="ans"><span class="me">你寫：−<span class="fr"><span>35</span><span>4</span></span></span><span class="right">正確：−7</span></div>
+ <div class="why">
+  <div class="step"><b class="k">觀念</b>：兩項都有 <span class="fr"><span>7</span><span>3</span></span>，先把它提出來（分配律反過來用）。</div>
+  <div class="step">① 25<span class="fr"><span>3</span><span>4</span></span>×(−<span class="fr"><span>7</span><span>3</span></span>)＋<span class="fr"><span>7</span><span>3</span></span>×22<span class="fr"><span>3</span><span>4</span></span>＝<span class="fr"><span>7</span><span>3</span></span>×(−25<span class="fr"><span>3</span><span>4</span></span>＋22<span class="fr"><span>3</span><span>4</span></span>)</div>
+  <div class="step">② 括號裡：分數部分 <span class="fr"><span>3</span><span>4</span></span> 和 <span class="fr"><span>3</span><span>4</span></span> 一正一負，<b>剛好抵消</b>；整數部分 −25＋22＝−3</div>
+  <div class="step">③ <span class="fr"><span>7</span><span>3</span></span>×(−3)＝<b>−7</b></div>
+  <div class="trap">⚠️ 你的 −<span class="fr"><span>35</span><span>4</span></span>＝<span class="fr"><span>7</span><span>3</span></span>×(−3<span class="fr"><span>3</span><span>4</span></span>)。提公因數的方法是對的！錯在括號裡把 22<span class="fr"><span>3</span><span>4</span></span>−25<span class="fr"><span>3</span><span>4</span></span> 算成 −3<span class="fr"><span>3</span><span>4</span></span>：帶分數相減時，<b>整數減整數、分數減分數</b>，<span class="fr"><span>3</span><span>4</span></span>−<span class="fr"><span>3</span><span>4</span></span>＝0。</div>
+  <div class="tip">✔ 檢查法：22<span class="fr"><span>3</span><span>4</span></span> 和 25<span class="fr"><span>3</span><span>4</span></span> 尾巴一樣，兩數差剛好是整數 3。</div>
+ </div>
+ <a class="go" href="fraction.html">去練分數的運算 →</a>
+</div>
+
+<!-- 三-11 -->
+<div class="card e">
+ <h3>第三大題 第 11 題 <span class="tag e">空白</span> <span class="tag q">2-1 倍數判別</span></h3>
+ <img src="exam/q/g7-114-2_s3q11.png" alt="三-11 題目">
+ <div class="ans"><span class="me blank">你寫：空白</span><span class="right">正確：6180</span></div>
+ <div class="why">
+  <div class="step"><b class="k">拆條件</b>：被 2 和 5 整除 → 個位是 <b>0</b>；被 3 整除 → 四個數字和是 3 的倍數。</div>
+  <div class="step">① 0 一定放個位，另外從 3、5、7、9 挑 3 張，和要是 3 的倍數：</div>
+  <div class="step">　3＋5＋7＝15 ✓　3＋5＋9＝17 ✗　3＋7＋9＝19 ✗　5＋7＋9＝21 ✓</div>
+  <div class="step">② 最大：用 5、7、9 由大排到小 → a＝<b>9750</b></div>
+  <div class="step">③ 最小：用 3、5、7 由小排到大 → b＝<b>3570</b></div>
+  <div class="step">④ a−b＝9750−3570＝<b>6180</b></div>
+  <div class="tip">✔ 一個條件一個條件處理：先定個位，再湊數字和，最後才排大小。</div>
+ </div>
+ <a class="go" href="factor.html">去練 2-1 因數與倍數 →</a>
+</div>
+
+<!-- 三-12 -->
+<div class="card e">
+ <h3>第三大題 第 12 題 <span class="tag e">空白</span> <span class="tag q">2-1 因數個數</span></h3>
+ <img src="exam/q/g7-114-2_s3q12.png" alt="三-12 題目">
+ <div class="ans"><span class="me blank">你寫：空白</span><span class="right">正確：124</span></div>
+ <div class="why">
+  <div class="step"><b class="k">關鍵</b>：什麼數「恰有 3 個因數」？試試看：4 的因數 1、2、4；9 的因數 1、3、9；25 的因數 1、5、25 → 都是<b>質數的平方</b>。</div>
+  <div class="step">① 因數一定有 1 和自己，第 3 個因數夾在中間，只能是那個質數</div>
+  <div class="step">② 其中一個因數是 11 → 這個數是 11<sup>2</sup>＝121（因數 1、11、121）</div>
+  <div class="step">③ a−3＝121 → a＝<b>124</b></div>
+  <div class="trap">⚠️ 最後一步別忘了：題目問 a，不是問 a−3。</div>
+ </div>
+ <a class="go" href="factor.html">去練 2-1 因數與倍數 →</a>
+</div>
+
+<!-- 三-14 -->
+<div class="card e">
+ <h3>第三大題 第 14 題 <span class="tag e">空白</span> <span class="tag q">2-2 最簡分數＋最小公倍數（挑戰題）</span></h3>
+ <img src="exam/q/g7-114-2_s3q14.png" alt="三-14 題目">
+ <div class="ans"><span class="me blank">你寫：空白</span><span class="right">正確：乙＞甲＞丙</span></div>
+ <div class="why">
+  <div class="step"><b class="k">觀念</b>：最簡分數＝分子分母<b>互質</b>（沒有共同質因數）。</div>
+  <div class="step">① 甲的分子 6＝2×3 → 甲的分母不能有 2、3</div>
+  <div class="step">　乙的分子 10＝2×5 → 乙的分母不能有 2、5</div>
+  <div class="step">　丙的分子 15＝3×5 → 丙的分母不能有 3、5</div>
+  <div class="step">② 三個分母的最小公倍數 240＝2<sup>4</sup>×3×5，每個分母都只能用 2、3、5 組成</div>
+  <div class="step">③ 2<sup>4</sup> 從哪來？只有丙可以有 2 → 丙的分母＝16</div>
+  <div class="step">　3 從哪來？只有乙可以有 3 → 乙的分母＝3</div>
+  <div class="step">　5 從哪來？只有甲可以有 5 → 甲的分母＝5</div>
+  <div class="step">④ 甲＝<span class="fr"><span>6</span><span>5</span></span>＝1.2、乙＝<span class="fr"><span>10</span><span>3</span></span>≈3.33、丙＝<span class="fr"><span>15</span><span>16</span></span>≈0.94</div>
+  <div class="step">⑤ 由大到小：<b>乙＞甲＞丙</b></div>
+  <div class="tip">✔ 這題是全卷最難的。先學會第一步「分子有哪些質因數，分母就不能有」就很好了。</div>
+ </div>
+ <a class="go" href="gcdlcm.html">去練最大公因數與最小公倍數 →</a>
+</div>
+
+<h2>四、答對的題目（點開看原題）</h2>
+<details><summary>第一大題 第 1～4 題</summary>
+ <img src="exam/q/g7-114-2_s1q1.png" alt="" style="max-width:100%"><img src="exam/q/g7-114-2_s1q2.png" alt="" style="max-width:100%">
+ <img src="exam/q/g7-114-2_s1q3.png" alt="" style="max-width:100%"><img src="exam/q/g7-114-2_s1q4.png" alt="" style="max-width:100%">
+</details>
+<details><summary>第二大題 第 2～4 題</summary>
+ <img src="exam/q/g7-114-2_s2q2.png" alt="" style="max-width:100%"><img src="exam/q/g7-114-2_s2q3.png" alt="" style="max-width:100%">
+ <img src="exam/q/g7-114-2_s2q4.png" alt="" style="max-width:100%">
+</details>
+<details><summary>第三大題 第 1、2、4、5、9、10、13 題</summary>
+ <img src="exam/q/g7-114-2_s3q1.png" alt="" style="max-width:100%"><img src="exam/q/g7-114-2_s3q2.png" alt="" style="max-width:100%">
+ <img src="exam/q/g7-114-2_s3q4.png" alt="" style="max-width:100%"><img src="exam/q/g7-114-2_s3q5.png" alt="" style="max-width:100%">
+ <img src="exam/q/g7-114-2_s3q9.png" alt="" style="max-width:100%"><img src="exam/q/g7-114-2_s3q10.png" alt="" style="max-width:100%">
+ <img src="exam/q/g7-114-2_s3q13.png" alt="" style="max-width:100%">
+</details>
+
+<h2>五、下一步練習建議</h2>
+<ol>
+ <li><b>最小公倍數</b>：每題算完用「答案÷每個數」檢查，再試「答案÷某個質因數」看會不會更小。</li>
+ <li><b>分數除法</b>：一定寫出「÷ 變 ×、後面倒過來」那一行，再約分。</li>
+ <li><b>帶分數相減</b>：整數和整數算、分數和分數算，尾巴一樣就直接抵消。</li>
+ <li><b>空白題</b>：先把題目「翻譯」成一句數學（例如「只能排一種」＝質數、「恰有 3 個因數」＝質數平方），就有方向了。</li>
+</ol>
+<p style="margin-top:24px"><a class="go" href="exam-sections.html">照課本節次練段考題 →</a></p>
+</div>
+</body>
+</html>
